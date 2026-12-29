@@ -1,6 +1,6 @@
 cask "aftertalk" do
-  version "1.0.2"
-  sha256 "0c6029b74837db61445f5ed7325b7026ff9d59783e961e8763f9e0531c503a44"
+  version "1.1.0"
+  sha256 "f34108daca659ed4d16b83fdc7e0dc8a11d38dbb5e8d95756cec990ed2f3b859"
 
   url "https://github.com/codebutler/AfterTalk/releases/download/v#{version}/AfterTalk-#{version}-macOS.dmg"
   name "AfterTalk"
